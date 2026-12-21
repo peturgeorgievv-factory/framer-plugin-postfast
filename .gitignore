@@ -1,0 +1,20 @@
+# Dependencies
+/node_modules
+
+# Build output and the packed plugin
+/dist
+plugin.zip
+
+# Local settings and secrets: an API key never goes in the repository
+.env
+.env.*
+!.env.example
+*.pem
+
+# Editors and OS
+.DS_Store
+.idea
+.vscode
+
+# Logs
+npm-debug.log*

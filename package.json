@@ -1,0 +1,47 @@
+{
+  "name": "framer-plugin-postfast",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Framer plugin: share CMS items on 11 social networks through PostFast.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/peturgeorgievv-factory/framer-plugin-postfast.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:harness": "vite --mode harness",
+    "mock": "node scripts/mock-postfast.mjs",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "preview": "vite preview",
+    "pack": "framer-plugin-tools pack",
+    "check-cors": "node scripts/check-cors.mjs"
+  },
+  "dependencies": {
+    "@framer/plugin": "^5.2.0",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@vitejs/plugin-react": "^6",
+    "eslint": "^9.9.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.9",
+    "framer-plugin-tools": "^1.2.3",
+    "globals": "^15.9.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.0.1",
+    "vite": "^8",
+    "vite-plugin-framer": "^1.1.0",
+    "vite-plugin-mkcert": "^1",
+    "vitest": "^5.1.2"
+  }
+}
